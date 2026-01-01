@@ -1,0 +1,9 @@
+Stack: (ví dụ Flutter + state management gì, DI gì, routing gì…)
+
+Kiến trúc: (MVVM / feature-layer)
+
+Quy ước code: naming, folder structure, error handling, logging
+
+Tiêu chuẩn chất lượng: lint rules, formatter, test strategy, CI
+
+“Không được làm”: tự đổi kiến trúc, thêm lib mới khi chưa hỏi, sửa format toàn repo…
